@@ -1,0 +1,13 @@
+{% extends 'myproj/index.html' %}
+ 
+ 
+{% block content %}
+<div class="send">
+        <p>mail send to {{ to }}</p>
+ 
+        <a href="{% url 'index' %}">Back to Home</a>
+    </p>
+</div>
+{% endblock %}
+ 
+ 
